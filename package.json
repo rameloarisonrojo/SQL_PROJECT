@@ -1,0 +1,11 @@
+{
+  "dependencies": {
+    "sequelize": "^6.37.7",
+    "sqlite3": "^5.1.7"
+  },
+  "scripts": {
+    "db:sync": "node scripts/sync.js",
+    "db:seed": "node scripts/seed.js",
+    "db:query": "node scripts/query.js"
+  }
+}
